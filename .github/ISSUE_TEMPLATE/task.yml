@@ -1,0 +1,14 @@
+name: 작업
+description: 해야 할 일을 기록해요
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: 목표
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 기준
+      description: 어떻게 되면 끝난 것인지 적어 주세요
