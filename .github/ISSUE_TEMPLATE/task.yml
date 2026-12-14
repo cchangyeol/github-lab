@@ -1,4 +1,4 @@
-name: 작업
+name: 작업 항목
 description: 해야 할 일을 기록해요
 body:
   - type: textarea
