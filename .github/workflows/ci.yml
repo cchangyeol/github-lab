@@ -1,1 +1,14 @@
-
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: README 확인
+        run: |
+          test -f README.md
+          echo "README 확인 완료"
