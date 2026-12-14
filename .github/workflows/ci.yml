@@ -10,5 +10,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: README 확인
         run: |
-          test -f READ.md
+          test -f README.md
           echo "README 확인 완료"
